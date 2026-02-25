@@ -34,6 +34,9 @@ public class Order {
         this.updatedAt = updatedAt;
     }
 
+    public Order() {
+    }
+
 
     // FACTORY METHOD
     public static Order create(User user, BigDecimal amount) {
@@ -125,5 +128,9 @@ public class Order {
 
     public Long getId() {
         return id;
+    }
+
+    public void setUser(User user) {
+        this.user = user;
     }
 }

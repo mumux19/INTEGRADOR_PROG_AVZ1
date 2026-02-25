@@ -44,4 +44,8 @@ public class OrderDTO {
     public BigDecimal getAmount() { return amount; }
     public LocalDateTime getCreatedAt() { return createdAt; }
     public LocalDateTime getUpdatedAt() { return updatedAt; }
+
+    public void setAmount(BigDecimal amount) {
+        this.amount = amount;
+    }
 }

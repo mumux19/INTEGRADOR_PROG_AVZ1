@@ -1,6 +1,6 @@
 package UseCase;
 
-import Config.ExpireUsersScheduler;
+
 import enums.UserStatus;
 import exception.UserUseCaseException;
 import model.User;

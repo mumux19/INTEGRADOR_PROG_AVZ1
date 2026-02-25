@@ -32,6 +32,9 @@ public class User {
         this.createdAt = createdAt;
     }
 
+    public User() {
+    }
+
     public static User create(String email, String password, String activationCode, int expirationMinutes ) {
 
         if (email == null || email.isBlank()) {
