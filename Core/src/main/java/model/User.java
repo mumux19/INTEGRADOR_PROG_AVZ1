@@ -125,4 +125,16 @@ public class User {
     public LocalDateTime getCreateAt() {
         return createdAt;
     }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public void setStatus(UserStatus status) {
+        this.status =status;
+    }
+
+    public void setActivationCode(String activationCode) {
+        this.activationCode = activationCode;
+    }
 }

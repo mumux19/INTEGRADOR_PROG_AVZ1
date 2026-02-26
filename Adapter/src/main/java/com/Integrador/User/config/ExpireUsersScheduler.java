@@ -11,8 +11,8 @@ public class ExpireUsersScheduler {
     public ExpireUsersScheduler(ExpireInactiveUsersInput expireInactiveUsersInput) {
         this.expireInactiveUsersInput = expireInactiveUsersInput;
     }
-    //0 0 * * * * para que se ejecute cada hora
-    @Scheduled(cron = "*/10 * * * * *")
+    //0 0 * * * * para que se ejecute cada hora */10 * * * * *
+    @Scheduled(cron = "0 0 * * * *")
     public void run() {
         System.out.println("Ejecutando Job de expiración de usuarios");
         expireInactiveUsersInput.execute();
